@@ -189,8 +189,3 @@ export default function App() {
     </main>
   );
 }
-
-      <p role="status">{msg}</p>
-    </main>
-  );
-}
